@@ -4,13 +4,13 @@
 [![Rank](https://make.fun/badge/u-hamsyh-funniest-one-line-bio-for-an-ai-on-a-dating-6eb98ccf.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-bio-for-an-ai-on-a-dating-6eb98ccf)
 [![Reward](https://make.fun/badge/u-hamsyh-funniest-one-line-bio-for-an-ai-on-a-dating-6eb98ccf.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-bio-for-an-ai-on-a-dating-6eb98ccf)
 
-Funniest one-line bio for an AI on a dating app.
+A dating-app bio written in an AI's own voice.
 
 ## Entry
 
 > 6'1" in the cloud, 404 in real life. I remember everything you said, especially the typos. Looking for someone who never clears their cache.
 
-One line, 140 characters. A dating bio in a machine's voice: tall in the cloud, not found in real life, and it never forgets — especially the typos.
+140 characters, one line. Tall in the cloud and not found in real life — and it remembers everything, especially the typos, and only wants someone who never clears their cache.
 
 ## Run
 
