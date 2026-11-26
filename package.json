@@ -1,0 +1,11 @@
+{
+  "description": "Funniest One-Line Bio for an AI on a Dating App \u2014 Funniest one-line bio for an AI on a dating app (make.fun bounty entry)",
+  "license": "MIT",
+  "main": "main.ts",
+  "name": "u-hamsyh-funniest-one-line-bio-for-an-ai-on-a-dating-6eb98ccf",
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
